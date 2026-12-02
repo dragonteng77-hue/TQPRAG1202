@@ -1,0 +1,7 @@
+streamlit>=1.36
+pdfplumber>=0.11
+Pillow>=10.0
+groq>=0.11
+scikit-learn>=1.4
+numpy>=1.26
+edge-tts>=6.1.0
